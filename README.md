@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Navya Salomi 👋
 
-<!--
-**Navya26082005/Navya26082005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student (Generative AI)
 
-Here are some ideas to get you started:
+💻 Python Developer | AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- SQL
+- HTML & CSS
+- Artificial Intelligence
+- Generative AI
+
+## Projects
+- AI Chatbot (Python)
+- AI Text Generator (Python)
+
+## Tools
+- Python
+- GitHub
+- VS Code
+
+## Contact
+LinkedIn: https://linkedin.com/in/NavyaSalomi
